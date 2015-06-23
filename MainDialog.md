@@ -11,7 +11,7 @@ The main dialog is divided into a few parts:
   1. [Status bar](MainDialog#Status_bar.md)
   1. [Menu](MainDialog#Menu.md)
 
-![https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_annotated.png](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/dialog_main_annotated.png)
+![https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_annotated.png](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_annotated.png)
 
 
 ---
@@ -21,17 +21,17 @@ The main dialog is divided into a few parts:
 
 On the left, the canvases are shown in a columns, and by clicking a name in the column, the corresponding canvas should show up on the right.
 
-At any time, you can click the ![http://lopes-eventbrowser.googlecode.com/svn/trunk/bitmaps/list-add.png](http://lopes-eventbrowser.googlecode.com/svn/trunk/bitmaps/list-add.png) button to add a new canvas, which will give you a completely clean canvas on which to draw graphs. If any canvas are no longer needed, you can remove it by clicking on the ![http://lopes-eventbrowser.googlecode.com/svn/trunk/bitmaps/list-remove.png](http://lopes-eventbrowser.googlecode.com/svn/trunk/bitmaps/list-remove.png) button. And finally, you can rename the canvas to a more descriptive name by clicking the ![http://lopes-eventbrowser.googlecode.com/svn/trunk/bitmaps/edit-rename.png](http://lopes-eventbrowser.googlecode.com/svn/trunk/bitmaps/edit-rename.png) button.
+At any time, you can click the ![https://raw.githubusercontent.com/xinluh/lopes-eventbrowser/master/bitmaps/list-add.png](https://raw.githubusercontent.com/xinluh/lopes-eventbrowser/master/bitmaps/list-add.png) button to add a new canvas, which will give you a completely clean canvas on which to draw graphs. If any canvas are no longer needed, you can remove it by clicking on the ![https://raw.githubusercontent.com/xinluh/lopes-eventbrowser/master/bitmaps/list-remove.png](https://raw.githubusercontent.com/xinluh/lopes-eventbrowser/master/bitmaps/list-remove.png) button. And finally, you can rename the canvas to a more descriptive name by clicking the ![https://raw.githubusercontent.com/xinluh/lopes-eventbrowser/master/bitmaps/edit-rename.png](https://raw.githubusercontent.com/xinluh/lopes-eventbrowser/master/bitmaps/edit-rename.png) button.
 
 The canvases you created can be exported to a text file then later imported back by the program for further editing, To export, go to menu File -> Export Canvases, and to import, go to menu File -> Import Canvases. All canvases can also be saved in other formats such as postscript, pdf, images, etc.; to do so, go to menu File -> Save As or File -> Save All As.
 
 By right clicking on the various parts (such as the axis, the title, the plots, etc.) on the canvas itself, you can have access to some ROOT function to modify the attributes of the graph such as color, marker type, etc.:
 
-[![](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_root_context_menu.png)](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/large/dialog_main_partial_root_context_menu.png##) (click to enlarge)
+[![](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_root_context_menu.png)](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/large/dialog_main_partial_root_context_menu.png##) (click to enlarge)
 
 ### Event cuts interface ###
 
-![https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_events.png](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/dialog_main_partial_events.png)
+![https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_events.png](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_events.png)
 
 The apply a cut, enter a cut in the textbox and click "Apply Cut". If you click "Save Cut", the event cut in the textbox will be saved, and you will be able to access the saved cuts by finding them in the drop-down list "Saved cuts". Additionally, the entries in "Saved cuts" are saved in a file called eventcuts.txt so that next time the program starts the saved cuts are recovered. See ConfigSettingFiles, section eventcuts.txt for more explanation.
 
@@ -41,7 +41,7 @@ By clicking the "View Data" button, you will be directed to a new dialog which c
 
 The branches available in the ROOT tree are shown in the lower left hand corner in a drop-down list:
 
-![https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_availablebranches.png](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/dialog_main_partial_availablebranches.png)
+![https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_availablebranches.png](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_main_partial_availablebranches.png)
 
 Whenever the input focus is on a textbox, one can select a branch from the drop-down list, and the name of the branch will be automatically inserted into the textbox to minimize typing errors (remember the branch name is case-sensitive!).
 
