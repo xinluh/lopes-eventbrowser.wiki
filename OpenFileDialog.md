@@ -2,7 +2,7 @@ This dialog will open every time you start Lopes-Eventbrowser, and when you choo
 
 Screenshot:
 
-[![](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/dialog_openfile.png)](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/large/dialog_openfile.png##) (click to enlarge)
+[![](https://raw.githubusercontent.com/wiki/xinluh/lopes-eventbrowser/pic/dialog_openfile.png)](http://lopes-eventbrowser.googlecode.com/svn/wiki/pic/large/dialog_openfile.png##) (click to enlarge)
 
 When the program is first started, any file with extension .root locating in the startup directory of the program is automatically recognized and added to the list of files to be opened. If this dialog is invoked from the menu in [main dialog](MainDialog.md), the ROOT file(s) currently opened will be in the list instead.
 
